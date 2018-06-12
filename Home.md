@@ -14,11 +14,17 @@ If anyone wants to add a new page. Then please create a design and add it to tem
 
 # Technical details
 Don’t use any framework. Only use html ,css, js and bootstrap or other css library.
+
 Make a separate stylesheet don’t use inline or in page css.
+
 Don’t but anyone’s personal detail on your page because it is an open source project, always use fake or dummy content.
+
 Please don’t copy and paste codes from websites like w3schools, stackoverflow.
+
 Every page has same must have same navigation and footer.
+
 ## Index page:
 Font use: oxygen regular, oxygen light, roboto.
+
 ## About page:
 Coder responsibility to complete this page as according to template. Because it’s depend on content and adjustment.
