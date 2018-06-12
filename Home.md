@@ -1,10 +1,15 @@
 
 # For those who want to contribute.
 It is an open project for our placement website only for 3rd year students. And no one is going to get credit for this.
+
 All pages must be flexible for all devices.
+
 If you start creating a page then please complete it, don’t quit. Because its your responsibility to finish that page if u start it.
+
 If you want to add some content please create an issue on GitHub.
+
 These are only template of website coder is free to upgrade the design. And make sure that your page must contain at least these requirements.
+
 If anyone wants to add a new page. Then please create a design and add it to template folder or simple code it and add to main folder.
 
 # Technical details
