@@ -17,11 +17,11 @@ Don’t use any framework. Only use html ,css, js and bootstrap or other css lib
 
 Make a separate stylesheet don’t use inline or in page css.
 
-Don’t but anyone’s personal detail on your page because it is an open source project, always use fake or dummy content.
+Don’t share personal details on your page because it is an open source project, always use fake or dummy content.
 
-Please don’t copy and paste codes from websites like w3schools, stackoverflow.
+Please don’t copy and paste codes from websites like w3schools, stackoverflow etc.
 
-Every page has same must have same navigation and footer.
+Every page must have same navigation and footer.
 
 ## Index page:
 Font use: oxygen regular, oxygen light, roboto.
